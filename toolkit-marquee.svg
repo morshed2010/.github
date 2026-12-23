@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="82" viewBox="0 0 900 82" role="img" aria-labelledby="title description">
+  <title id="title">Morshed's animated toolkit</title>
+  <desc id="description">Scrolling gradient text listing Git, GitHub, VS Code, HTML, CSS, JavaScript, TypeScript, and Python.</desc>
+  <defs>
+    <linearGradient id="toolkit-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="50%" stop-color="#7F00FF" />
+      <stop offset="100%" stop-color="#00FFA3" />
+      <animate attributeName="x1" values="0%;100%;0%" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;0%;100%" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="82" rx="16" fill="#0D1117" />
+  <g font-family="Verdana, sans-serif" font-size="25" font-weight="700" letter-spacing="3" fill="url(#toolkit-gradient)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="16s" repeatCount="indefinite" />
+    <text x="0" y="53" textLength="900" lengthAdjust="spacingAndGlyphs">GIT  •  GITHUB  •  VS CODE  •  HTML  •  CSS  •  JAVASCRIPT  •  TYPESCRIPT  •  PYTHON</text>
+    <text x="900" y="53" textLength="900" lengthAdjust="spacingAndGlyphs">GIT  •  GITHUB  •  VS CODE  •  HTML  •  CSS  •  JAVASCRIPT  •  TYPESCRIPT  •  PYTHON</text>
+  </g>
+</svg>
