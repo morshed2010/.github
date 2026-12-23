@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" role="img" aria-labelledby="title description">
+  <title id="title">Morshed's animated profile marquee</title>
+  <desc id="description">Scrolling gradient text: Morshed, Developer, Builder, Creator, Always Learning.</desc>
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F00FF" />
+      <stop offset="50%" stop-color="#E100FF" />
+      <stop offset="100%" stop-color="#FF6A00" />
+      <animate attributeName="x1" values="0%;100%;0%" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;0%;100%" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="92" rx="18" fill="#0D1117" />
+  <g font-family="Verdana, sans-serif" font-size="28" font-weight="700" letter-spacing="3" fill="url(#rainbow)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="13s" repeatCount="indefinite" />
+    <text x="0" y="58" textLength="900" lengthAdjust="spacingAndGlyphs">✦ MORSHED  •  DEVELOPER  •  BUILDER  •  CREATOR  •  ALWAYS LEARNING  ✦</text>
+    <text x="900" y="58" textLength="900" lengthAdjust="spacingAndGlyphs">✦ MORSHED  •  DEVELOPER  •  BUILDER  •  CREATOR  •  ALWAYS LEARNING  ✦</text>
+  </g>
+</svg>
